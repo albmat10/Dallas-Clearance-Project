@@ -6,9 +6,9 @@ Course project (ITSS/OPRE 3312). The product is a Streamlit dashboard, `src/app.
 
 Always do these steps in order. Skipping one is how people end up seeing the old version.
 
-1. Be on the right branch. Until the pull request is merged, the current design is only on `feature/wk14-option-c`; `main` still has the old dark dashboard.
+1. Be on `main` and up to date (the new design was merged in pull request #27).
    ```bash
-   git fetch && git checkout feature/wk14-option-c && git pull
+   git checkout main && git pull
    ```
 2. Stop any Streamlit that is already running. An old server keeps serving the old app, and Streamlit reads `.streamlit/config.toml` (which turns on the website) only when it starts. Find it with `lsof -i :8501` (Windows: `netstat -ano | findstr 8501`) and stop it, or press Ctrl+C in its terminal.
 3. Install and start from the repo root, never from inside `src/`:
