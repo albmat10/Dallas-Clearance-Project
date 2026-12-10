@@ -2,6 +2,8 @@
 
 How often are Dallas homicides solved, and has that changed? This project audits 61 years of FBI data on 14,157 Dallas homicides and presents the answer as an interactive Streamlit dashboard with a companion HTML website.
 
+**Live demo:** [dallas-homicide-clearance.streamlit.app](https://dallas-homicide-clearance.streamlit.app/)
+
 **Headline finding:** nine in ten Dallas homicides were cleared between 1965 and 1974. Since 2014, 54%.
 
 ![Dallas Clearance Project website](docs/screenshot.png)
