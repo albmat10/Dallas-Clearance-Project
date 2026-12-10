@@ -25,7 +25,7 @@ Python, pandas, Streamlit, scikit-learn, statsmodels, Folium, SQLite, Jinja2, py
 
 ## Team
 
-Built as a team project for ITSS/OPRE 3312 at UT Dallas by team DayOne: Albin Abraham Mathew, Tanveer Mangat, Jotish Chowdary Boddu and Jasreet ([@Jasreet718](https://github.com/Jasreet718)).
+Built as a team project for ITSS/OPRE 3312 at UT Dallas by team DayOne: Albin Abraham Mathew, Tanveer Mangat, Jotish Chowdary Boddu and Jasreet Mangat.
 
 My part (Albin):
 - Redesigned the dashboard: skyline hero, sticky year filter, card layout, theme, and the Sources & Method tab.
